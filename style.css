@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(3, 71, 72);
+    text-align: center;
+}
+.container{
+    height: 70vh;
+    display: flex;
+    /* flex-wrap: wrap; */
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+    
+    
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+    
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0,0,1rem rgba(0, 0, 0, 0.8);
+    font-size: 8vmin;
+    color: rgb(3, 71, 72);
+    background-color:rgb(249, 222, 222);
+
+
+}
+h1{
+
+    color: rgb(249, 222, 222);
+}
+#reset{
+    border-radius: 1rem;
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: rgb(249, 222, 222);
+    color:rgb(3, 71, 72);
+    border: none;
+
+}
+
+#newbtn{
+    border-radius: 1rem;
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: rgb(249, 222, 222);
+    color:rgb(3, 71, 72);
+    border: none;
+
+}
+.hide{
+    display: none;
+}
+.msg-container{
+    height: 10vmin;
+    /* display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-direction: column; */
+    gap: 2rem;
+}
+#msg{
+    font-size: 4vmin;
+    color: rgb(249, 222, 222);
+}
